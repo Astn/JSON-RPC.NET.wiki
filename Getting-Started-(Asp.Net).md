@@ -39,7 +39,12 @@ In Global.asax.cs add a new static member of your new service class type.
 
 ```csharp
 public class Global : System.Web.HttpApplication {
-    private static HelloWorldService service = new HelloWorldService();
+    private HelloWorldService service;
+
+    // important that you do this as part of the asp.net lifecycle instead of as static due to the way IIS works. 
+    override void init() { 
+       service = new HelloWorldService();
+    }
 }
 ```
 
