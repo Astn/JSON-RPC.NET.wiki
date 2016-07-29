@@ -3,7 +3,7 @@
 * [Sockets](https://github.com/Astn/JSON-RPC.NET/wiki/Getting-Started-(Sockets))
 * [Asp.Net](https://github.com/Astn/JSON-RPC.NET/wiki/Getting-Started-(Asp.Net))
 
-## Advanced Concepts
+## Going Deeper
 * [Method Names](https://github.com/Astn/JSON-RPC.NET/wiki/Method-Names)
 * [Exceptions](https://github.com/Astn/JSON-RPC.NET/wiki/Exceptions)
 * [Context](https://github.com/Astn/JSON-RPC.NET/wiki/Context)
