@@ -1,7 +1,5 @@
 
 
-# Alternative Implementations
-
 [options="header"]
 |=======================
 |Name |JSON-RPC version      |Description |Languages(s)
