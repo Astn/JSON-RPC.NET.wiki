@@ -1,5 +1,7 @@
 Using json-rpc.net within a asp.net application;
 
+-- Please see this issue until the wiki is updated. https://github.com/Astn/JSON-RPC.NET/pull/83
+
 1. Create a new ASP.NET Web Application.
 2. Use NuGet to Download the most recent [JSON-RPC.NET Asp.Net](https://www.nuget.org/packages/AustinHarris.JsonRpc.AspNet/) package.
 3. Edit the web.config file and add a http handler.
