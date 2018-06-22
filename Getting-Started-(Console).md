@@ -39,7 +39,7 @@ Direct input from the console to the JsonRpc Processor and pass the output back 
 
             for (string line = Console.ReadLine(); !string.IsNullOrEmpty(line); line = Console.ReadLine())
             {
-                var async = new JsonRpcStateAsync(rpcResultHandler, services);
+                var async = new JsonRpcStateAsync(rpcResultHandler, null);
                 async.JsonRpc = line;
                 JsonRpcProcessor.Process(async);
             }
