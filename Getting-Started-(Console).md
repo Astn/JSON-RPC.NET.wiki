@@ -33,15 +33,12 @@ namespace Example
 Direct input from the console to the JsonRpc Processor and pass the output back to the console
 
 ```csharp
-  static void Main(string[] args)
+  async static void Main(string[] args)
         {
-            var rpcResultHandler = new AsyncCallback(_ => Console.WriteLine(((JsonRpcStateAsync)_).Result));
-
             for (string line = Console.ReadLine(); !string.IsNullOrEmpty(line); line = Console.ReadLine())
             {
-                var async = new JsonRpcStateAsync(rpcResultHandler, null);
-                async.JsonRpc = line;
-                JsonRpcProcessor.Process(async);
+                var response = await JsonRpcProcessor.Process(line);
+                Console.WriteLine(response.Result);
             }
         }
 ```
