@@ -25,8 +25,6 @@ namespace BeOpen.Front.Plugins.RPC.JSON.Socket
         private static readonly HttpListener Server = new HttpListener();
         private static readonly string Url = $"http://{Settings.Default.Host}:{Settings.Default.Port}/";
 
-        public static Dictionary<Guid, Guid> CreatedOrders = new Dictionary<Guid, Guid>();
-
         public static Dictionary<Guid, Tuple<HttpListenerWebSocketContext, Guid?>> Clients = new Dictionary<Guid, Tuple<HttpListenerWebSocketContext, Guid?>>();
 
         public RPCServer()
